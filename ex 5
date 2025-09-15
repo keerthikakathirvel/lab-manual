@@ -1,0 +1,15 @@
+student_name="Keerthy"
+age=22
+gpa=8.5
+is_present=True
+next_year_age=age+1
+print("Student Name:",student_name)
+print("age:",age)
+print("GPA:",gpa)
+print("Is Present:",is_present)
+print("Age Next Year:",next_year_age)
+print("Type of student_name:",type(student_name))
+print("Type of age:",type(age))
+print("Type of gpa:",type(gpa))
+print("Type of os_present:",type(is_present))
+print("Tytpe of next_year_age:",type(next_year_age))
